@@ -5,6 +5,14 @@ Nexus brings coursework, academic records, mentor communication, and parent–te
 - [Open the live portal](https://nexus-academic-portal.web.app/)
 - [Read the account and workspace guide](https://nexus-academic-portal.web.app/guide/)
 
+## Source code
+
+The files here are selected browser modules from the live Nexus portal. Use the live portal to try sign-in and connected workspaces.
+
+- [Dashboard](dashboard.js), [role labels and navigation](config.js), and [icons](icons.js) render the academic overview.
+- [Sample data](data.js) and [local demo state](store.js) run against fictional coursework and records.
+- [Text review](review.js) and its [stylesheet](review.css) show how Nexus compares text with a supplied reference and checks common IEEE conventions.
+
 ## Getting started
 
 1. Create an account or sign in with Google. Choose your university and role when setting up your profile.
