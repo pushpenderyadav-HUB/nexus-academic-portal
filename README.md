@@ -9,9 +9,9 @@ Nexus brings coursework, academic records, mentor communication, and parent–te
 
 The files here are selected browser modules from the live Nexus portal. Use the live portal to try sign-in and connected workspaces.
 
-- [Dashboard](dashboard.js), [role labels and navigation](config.js), and [icons](icons.js) render the academic overview.
-- [Sample data](data.js) and [local demo state](store.js) run against fictional coursework and records.
-- [Text review](review.js) and its [stylesheet](review.css) show how Nexus compares text with a supplied reference and checks common IEEE conventions.
+- [Dashboard](source/dashboard.js), [role labels and navigation](source/config.js), and [icons](source/icons.js) render the academic overview.
+- [Sample data](source/data.js) and [local demo state](source/store.js) run against fictional coursework and records.
+- [Text review](source/review.js) and its [stylesheet](source/review.css) show how Nexus compares text with a supplied reference and checks common IEEE conventions.
 
 ## Getting started
 
